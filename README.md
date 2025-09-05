@@ -1,54 +1,84 @@
-# Minimalist Portfolio
+# 👋 Hi there, I'm Joshqin Alimboyev
 
-A clean, modern portfolio website built with Next.js and Tailwind CSS, featuring smooth animations and dark/light theme support.
+### 🎓 Education
 
-## ✨ Features
+* **IT Center**, Khorezm, Uzbekistan *(Apr 2022 - May 2023)*
+* **Astrum IT-Academy**, Tashkent, Uzbekistan *(Jul 2023 - Jul 2024)*
 
-- **Minimalist Design** - Clean typography with Geist font and strategic use of whitespace
-- **Responsive Layout** - Mobile-first design that works on all devices
-- **Theme Toggle** - Seamless dark/light mode switching
-- **Smooth Animations** - Subtle scroll-triggered animations and hover effects
-- **Modern Stack** - Built with Next.js 15, TypeScript, and Tailwind CSS
+### 🌐 Languages
 
-## 🚀 Built With
+* Uzbek (Native)
+* Russian (Fluent)
+* English (B1)
+* Japanese (N4)
 
-- [Next.js](https://nextjs.org/) - React framework
-- [TypeScript](https://www.typescriptlang.org/) - Type safety
-- [Tailwind CSS](https://tailwindcss.com/) - Styling
-- [v0.dev](https://v0.dev/) - AI-powered development
+### 💼 Experience
 
-## 📦 Getting Started
+* **IT Center**, Khorezm *(Aug 2023 - Nov 2023)*
 
+  * Mentor on HTML & CSS for 4 months.
+* **Astrum IT Academy**, Tashkent *(Sep 2024)*
 
-# Clone the repository
-```
-git clone https://github.com/daik1i-man/daik1i-man.git
-```
+  * Full-Stack Developer
 
-# Install dependencies
-```
-npm install
-```
+### 🛠 Skills
 
-# Run development server
-```
-npm run dev
-```
+HTML · CSS · Sass · TailwindCSS · JavaScript · TypeScript · React.js · Next.js · REST API · ShadcnUI · HeroUI · Redux · Express.js · NestJS · PostgreSQL · MongoDB · MySQL · Redis · Prisma · JWT · Docker · Figma · GitHub · Linux Mint OS · Asana · Trello · GitHub Actions (CI/CD)
 
-Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
+### 🚀 Projects
 
-## 🎨 Customization
+* **Opharm.uz** — Online Pharmacy *(Jun 2024 - Aug 2024)*
+* **Just Robotics** — Educational center in robotics *(Oct 2024 - Dec 2024)*
+* **Suvsoz** — Payment realization for water system *(Feb 2025 - Apr 2025)*
 
-The portfolio is designed to be easily customizable:
+### 📫 Contact
 
-- Update personal information in `app/page.tsx`
-- Modify colors and styling in `app/globals.css`
-- Add or remove sections as needed
-
-## 📄 License
-
-Open source and available under the [MIT License](LICENSE).
+* 📧 [olimboevjoshqin@gmail.com](mailto:olimboevjoshqin@gmail.com)
+* 🌐 [GitHub](https://github.com/daik1i-man) · [LinkedIn](https://linkedin.com/in/daik1i-man) · [Telegram](https://t.me/daik1i_man)
 
 ---
 
-**Built with using [v0.dev](https://v0.dev)**
+## 🎨 GitHub Friendly Style
+
+### ⚡ GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=daik1i-man&show_icons=true&theme=tokyonight" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=daik1i-man&layout=compact&theme=tokyonight" width="42%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daik1i-man&theme=tokyonight" width="70%" />
+</div>
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=daik1i-man&theme=tokyonight&margin-w=10&margin-h=10&row=1&column=6" />
+</div>
+
+### 🛠 Tech Stack
+
+<p>
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="40" height="40"/>
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+</p>
+
+### 🚀 Featured Projects
+
+* [Opharm.uz](#) 💊 — Online Pharmacy
+* [Just Robotics](#) 🤖 — Robotics Education Platform
+* [Suvsoz](#) 💧 — Water System Payment Platform
+
+---
+
+✨ *"Always building, always learning."*
